@@ -21,7 +21,7 @@
     "@strapi/provider-upload-local": "5.18.1",
     "@strapi/strapi": "5.18.1",
     "pg": "8.8.0",
-    "react": "^18.0.0",
+    "react": "^19.2.4",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
     "styled-components": "^6.0.0"
